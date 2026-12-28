@@ -1,0 +1,6 @@
+{
+  "name": "Avenue Star Realty",
+  "description": "Ultra-luxury commercial and residential real estate advisory across Bahadurgarh (Harmony Heights, HL City), Gurgaon, Dwarka Expressway, and Faridabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #041A10;
+  --color-forest-soft: #072417;
+  --color-forest-deep: #02110A;
+  --color-alabaster: #F5F4EF;
+  --color-alabaster-warm: #EDEBE3;
+  --color-gold: #C5A059;
+  --color-gold-light: #D9B978;
+  --color-gold-dark: #8B6D2E;
+  --color-whatsapp: #16A34A;
+  --color-whatsapp-dark: #12843C;
+
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  body {
+    background-color: #041A10;
+    color: #072719;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #C5A059;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.luxury-shadow {
+  box-shadow: 0 24px 60px -24px rgba(4, 26, 16, 0.16);
+}
+
+.luxury-card-shadow {
+  box-shadow: 0 12px 32px -18px rgba(7, 39, 25, 0.12);
+}
+
+.hero-frame-shadow {
+  box-shadow: 0 32px 80px -20px rgba(0, 0, 0, 0.55);
+}
